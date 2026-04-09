@@ -1,9 +1,5 @@
 services:
-  # ============================================================
-  # PgAdmin — Administrador de bases de datos
-  # http://localhost:5050 | admin@arkano.com / admin
-  # Para conectar a las BDs usar host.docker.internal como host
-  # ============================================================
+
   pgadmin:
     image: dpage/pgadmin4:latest
     container_name: pgadmin
@@ -15,9 +11,7 @@ services:
     volumes:
       - pgadmin_data:/var/lib/pgadmin
 
-  # ============================================================
-  # Apache Kafka + Zookeeper
-  # ============================================================
+
   zookeeper:
     image: confluentinc/cp-zookeeper:7.6.0
     container_name: zookeeper
@@ -49,10 +43,6 @@ services:
       timeout: 10s
       retries: 5
 
-  # ============================================================
-  # Kafka UI — Visualizar topics, mensajes y consumers
-  # http://localhost:8080
-  # ============================================================
   kafka-ui:
     image: provectuslabs/kafka-ui:latest
     container_name: kafka-ui
