@@ -1,0 +1,15 @@
+{
+  "name": "ms-llm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Microservicio de inteligencia artificial para explicaciones financieras",
+  "scripts": {
+    "build": "nest build",
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "test": "jest --passWithNoTests",
+    "test:e2e": "jest --config ./test/jest-e2e.config.ts --passWithNoTests",
+    "lint": "eslint \"{src,test}/**/*.ts\"",
+    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\""
+  }
+}
